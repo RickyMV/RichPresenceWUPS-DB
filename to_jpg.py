@@ -12,7 +12,7 @@ try:
     print("")
     for i in files:
         print(f"\rAdding {i}...")
-        os.system(f"magick downloads/{i}.tga -resize 400% -quality 100% icons/{i}.jpg")
+        os.system(f"convert downloads/{i}.tga -resize 400% -quality 100% icons/{i}.jpg")
     os.system("cd ..")
     print("Icons added.")
 except:
